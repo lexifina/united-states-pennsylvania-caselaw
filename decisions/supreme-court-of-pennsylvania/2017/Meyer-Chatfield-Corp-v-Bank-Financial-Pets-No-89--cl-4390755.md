@@ -1,0 +1,98 @@
+---
+court: "Supreme Court of Pennsylvania"
+docket: "Meyer-Chatfield Corp v. Bank Financial Pets - No. 893 MAL 2016"
+decided: "2017-05-11"
+precedential_status: "published"
+precedential_note: "as CourtListener records it"
+source_url: "https://www.courtlistener.com/opinion/4390755/meyer-chatfield-corp-v-bank-financial-pets/"
+court_url: "http://www.pacourts.us/assets/opinions/Supreme/out/893MAL2016 - 10309651817325171.pdf"
+source: "CourtListener bulk data of 31 December 2026 (Free Law Project), free of known copyright restrictions"
+cl_id: 4390755
+---
+
+# Meyer-Chatfield Corp v. Bank Financial Pets
+
+## Order
+
+IN THE SUPREME COURT OF PENNSYLVANIA
+ MIDDLE DISTRICT
+
+MEYER-CHATFIELD CORP. : No. 892 MAL 2016
+ :
+ v. : Petition for Allowance of Appeal from
+ : the Order of the Superior Court
+BANK FINANCIAL SERVICES GROUP, :
+STEVEN GOLDBERG, STEVEN :
+GOLDBERG SOLE PROPRIETORSHIP, :
+DAVID PAYNE, ARNOLD WINICK, :
+WILLIAM BORCHERT AND DANIEL :
+BARBAREE :
+ :
+MEYER-CHATFIELD :
+ADMINISTRATIVE SERVICES, LLC :
+ :
+ v. :
+ :
+BANK FINANCIAL SERVICES GROUP, :
+STEVEN GOLDBERG, STEVEN :
+GOLDBERG SOLE PROPRIETORSHIP, :
+DAVID PAYNE, ARNOLD WINICK, :
+WILLIAM BORCHERT AND DANIEL :
+BARBAREE :
+ :
+ :
+PETITION OF: BANK FINANCIAL :
+SERVICES GROUP, STEVEN :
+GOLDBERG, STEVEN GOLDBERG :
+SOLE PROPRIETORSHIP, DAVID :
+PAYNE, ARNOLD WINICK, WILLIAM :
+BORCHERT AND DANIEL BARBAREE :
+(THE "BFS PARTIES") :
+ :
+ :
+
+MEYER-CHATFIELD CORP. : No. 893 MAL 2016
+ :
+ v. : Petition for Allowance of Appeal from
+ : the Order of the Superior Court
+BANK FINANCIAL SERVICES GROUP, :
+STEVEN GOLDBERG, STEVEN :
+GOLDBERG SOLE PROPRIETORSHIP, :
+DAVID PAYNE, ARNOLD WINICK, :
+
+WILLIAM BORCHERT AND DANIEL :
+BARBAREE :
+ :
+MEYER-CHATFIELD :
+ADMINISTRATIVE SERVICES, LLC :
+ :
+ v. :
+ :
+BANK FINANCIAL SERVICES GROUP, :
+STEVEN GOLDBERG, STEVEN :
+GOLDBERG SOLE PROPRIETORSHIP, :
+DAVID PAYNE, ARNOLD WINICK, :
+WILLIAM BORCHERT AND DANIEL :
+BARBAREE :
+ :
+ :
+PETITION OF: BANK FINANCIAL :
+SERVICES GROUP, STEVEN :
+GOLDBERG, DAVID PAYNE, ARNOLD :
+WINICK, WILLIAM BORCHERT, DANIEL :
+BARBAREE, AND STEVEN GOLDBERG :
+SOLE PROPRIETORSHIP :
+ :
+ :
+ :
+ :
+
+ORDER
+
+PER CURIAM
+
+AND NOW, this 11th day of May, 2017, the Petition for Allowance of Appeal is
+
+DENIED.
+
+[892 MAL 2016 and 893 MAL 2016] - 2
